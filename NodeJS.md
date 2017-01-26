@@ -1,5 +1,9 @@
 Note: this is still quite experimental. Consider using [service-my-wallet-v3](https://github.com/blockchain/service-my-wallet-v3) instead.
 
+## Overview
+
+* [Presentation by Sjors](https://www.youtube.com/watch?v=JLpWxvgqmiA), December 2016 in Delft, The Netherlands
+
 ## Install
 
 ```sh
