@@ -7,7 +7,7 @@ Note: this is still quite experimental. Consider using [service-my-wallet-v3](ht
 ## Install
 
 ```sh
-npm install blockchain/my-wallet-v3#v3.24.5
+npm install blockchain/my-wallet-v3#v3.27.1
 ```
 
 ## Load
